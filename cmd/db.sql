@@ -54,7 +54,6 @@ CREATE TABLE `x_merchant` (
   `merchant_id` int(11) DEFAULT '0' COMMENT 'id',
   `merchant_name` varchar(255) DEFAULT '' COMMENT '商户名称',
   `state` int(11) DEFAULT '1' COMMENT '状态 1启用,2禁用',
-  `secret_key` varchar(64) DEFAULT '' COMMENT '接口秘钥',
   `memo` varchar(255) DEFAULT '' COMMENT '备注',
   `create_time` datetime(3) DEFAULT CURRENT_TIMESTAMP(3) COMMENT '创建时间',
   PRIMARY KEY (`auto_id`) /*T![clustered_index] CLUSTERED */,

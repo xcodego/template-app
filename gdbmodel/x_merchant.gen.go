@@ -16,7 +16,6 @@ type XMerchant struct {
 	MerchantID   int32     `gorm:"column:merchant_id;comment:id" json:"merchant_id"`                                // id
 	MerchantName string    `gorm:"column:merchant_name;comment:商户名称" json:"merchant_name"`                          // 商户名称
 	State        int32     `gorm:"column:state;default:1;comment:状态 1启用,2禁用" json:"state"`                          // 状态 1启用,2禁用
-	SecretKey    string    `gorm:"column:secret_key;comment:接口秘钥" json:"secret_key"`                                // 接口秘钥
 	Memo         string    `gorm:"column:memo;comment:备注" json:"memo"`                                              // 备注
 	CreateTime   time.Time `gorm:"column:create_time;default:CURRENT_TIMESTAMP(3);comment:创建时间" json:"create_time"` // 创建时间
 }
