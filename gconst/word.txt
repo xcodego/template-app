@@ -3,5 +3,4 @@ pre
 test
 prod
 token
-write_log
 verify_code
