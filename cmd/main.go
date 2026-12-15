@@ -250,8 +250,6 @@ func sanitizeDbSQL(filename string) error {
 	s := string(data)
 	s = autoIncrementRe.ReplaceAllString(s, "")
 	s = autoRandomBaseRe.ReplaceAllString(s, "")
-	s = strings.ReplaceAll(s, " DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci", "")
-	s = strings.ReplaceAll(s, "COLLATE utf8mb4_general_ci ", "")
 	return os.WriteFile(filename, []byte(s), 0666)
 }
 

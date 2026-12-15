@@ -12,12 +12,12 @@ const TableNameXMerchant = "x_merchant"
 
 // XMerchant mapped from table <x_merchant>
 type XMerchant struct {
-	AutoID       int64     `gorm:"column:auto_id;primaryKey;comment:自增 id" json:"auto_id"`                          // 自增 id
-	MerchantID   int32     `gorm:"column:merchant_id;comment:id" json:"merchant_id"`                                // id
-	MerchantName string    `gorm:"column:merchant_name;comment:商户名称" json:"merchant_name"`                          // 商户名称
-	State        int32     `gorm:"column:state;default:1;comment:状态 1启用,2禁用" json:"state"`                          // 状态 1启用,2禁用
-	Memo         string    `gorm:"column:memo;comment:备注" json:"memo"`                                              // 备注
-	CreateTime   time.Time `gorm:"column:create_time;default:CURRENT_TIMESTAMP(3);comment:创建时间" json:"create_time"` // 创建时间
+	AutoID     int64     `gorm:"column:auto_id;primaryKey;comment:自增 id" json:"auto_id"`                          // 自增 id
+	ID         int32     `gorm:"column:id;comment:id" json:"id"`                                                  // id
+	Name       string    `gorm:"column:name;comment:商户名称" json:"name"`                                            // 商户名称
+	State      int32     `gorm:"column:state;default:1;comment:状态 1启用,2禁用" json:"state"`                          // 状态 1启用,2禁用
+	Memo       string    `gorm:"column:memo;comment:备注" json:"memo"`                                              // 备注
+	CreateTime time.Time `gorm:"column:create_time;default:CURRENT_TIMESTAMP(3);comment:创建时间" json:"create_time"` // 创建时间
 }
 
 // TableName XMerchant's table name
