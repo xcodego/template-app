@@ -50,15 +50,12 @@ CREATE TABLE `x_admin_user` (
 ) ENGINE=InnoDB;
 
 CREATE TABLE `x_merchant` (
-  `auto_id` bigint(20) NOT NULL /*T![auto_rand] AUTO_RANDOM(5) */,
+  `auto_id` bigint(20) NOT NULL /*T![auto_rand] AUTO_RANDOM(5) */ COMMENT '自增 id',
   `merchant_id` int(11) DEFAULT '0' COMMENT 'id',
   `merchant_name` varchar(255) DEFAULT '' COMMENT '商户名称',
   `state` int(11) DEFAULT '1' COMMENT '状态 1启用,2禁用',
   `secret_key` varchar(64) DEFAULT '' COMMENT '接口秘钥',
-  `callback` varchar(255) DEFAULT '' COMMENT '回调地址',
-  `wallet_type` int(11) DEFAULT '1' COMMENT '钱包类型 1转账,2单一',
   `memo` varchar(255) DEFAULT '' COMMENT '备注',
-  `preset_role_id` int(11) DEFAULT NULL COMMENT '预设角色 id',
   `create_time` datetime(3) DEFAULT CURRENT_TIMESTAMP(3) COMMENT '创建时间',
   PRIMARY KEY (`auto_id`) /*T![clustered_index] CLUSTERED */,
   UNIQUE KEY `idx_merchant_id` (`merchant_id`)
