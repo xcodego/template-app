@@ -1,5 +1,7 @@
 package gconst
 
+import "fmt"
+
 type KeyGen struct {
 	project string
 	name    string
@@ -12,4 +14,7 @@ func NewKeyGen(project, name, id string) *KeyGen {
 		name:    name,
 		id:      id,
 	}
+}
+func (k *KeyGen) AdminRoleAuth(merchantId int, roleId int) string {
+	return fmt.Sprintf("%v:admin:role:auth:%v:%v", k.project, merchantId, roleId)
 }
